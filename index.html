@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Manga Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#maincontent">Skip to Main Content</a>
+
+  <header>
+    <h1>Accessible Manga Photo Gallery</h1>
+    <p>Hover over an image or use the keyboard to preview each manga cover.</p>
+  </header>
+
+  <main id="maincontent">
+    <div id="image" aria-live="polite">
+      Hover over an image below to display here.
+    </div>
+
+    <section class="gallery" aria-label="Manga cover gallery">
+      <img class="preview" src="images/onepiece.jpg" alt="One Piece cover showing Monkey D. Luffy">
+      <img class="preview" src="images/naruto.jpg" alt="Naruto cover showing Naruto Uzumaki">
+      <img class="preview" src="images/aot.jpg" alt="Attack on Titan cover with the main characters">
+      <img class="preview" src="images/deathnote.jpg" alt="Death Note cover with Light Yagami and Ryuk">
+      <img class="preview" src="images/dragonball.jpg" alt="Dragon Ball cover showing Goku">
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Accessible Photo Gallery Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
